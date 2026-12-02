@@ -1,0 +1,15 @@
+# Every threshold lives here. Code reads this file; no threshold
+# number is hard-coded in the pipeline.
+yoy_suspicious_high: 2.0        # revenue YoY above +200% is suspicious
+yoy_suspicious_low: -0.8        # revenue YoY below -80% is suspicious
+margin_change_flag_pp: 0.20     # net margin moves more than 20 points
+zscore_threshold: 3.0           # |z-score| within sector above 3 is an outlier
+balance_sheet_tolerance_pct: 0.02  # Assets vs Liabilities+Equity within 2%
+null_rate_warn_pct: 0.10        # null rate above 10% for a metric-year warns
+min_revenue_for_outlier: 100.0  # ignore tiny-revenue companies in outlier tests (millions)
+quality:
+  bs_fail_weight: 50.0
+  null_weight: 30.0
+  # Restatements are normal in SEC filings (quarterly cumulative
+  # reporting re-files the same period), so they cost at most 5 points.
+  restatement_weight: 5.0

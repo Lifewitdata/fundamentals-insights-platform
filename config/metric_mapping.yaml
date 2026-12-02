@@ -1,0 +1,38 @@
+# Raw SEC tag -> standard metric. One standard metric can come from
+# many raw tags; that is the whole point of this file.
+# statement: income / balance_sheet / cash_flow
+Revenue:
+  statement: income
+  tags: [Revenues, RevenueFromContractWithCustomerExcludingAssessedTax,
+         RevenueFromContractWithCustomerIncludingAssessedTax,
+         SalesRevenueNet, SalesRevenueGoodsNet, SalesRevenueServicesNet]
+NetIncomeLoss:
+  statement: income
+  tags: [NetIncomeLoss, NetIncomeLossAvailableToCommonStockholdersBasic,
+         ProfitLoss, NetIncomeLossAttributableToParent]
+Assets:
+  statement: balance_sheet
+  tags: [Assets, AssetsCurrent]
+Liabilities:
+  statement: balance_sheet
+  # NOTE: LiabilitiesAndStockholdersEquity is deliberately NOT here —
+  # it is a total (liabilities + equity), not a liability. Mapping it
+  # here broke the balance-sheet identity check on real SEC data.
+  tags: [Liabilities, LiabilitiesCurrentAndNoncurrent]
+StockholdersEquity:
+  statement: balance_sheet
+  tags: [StockholdersEquity,
+         StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest]
+LongTermDebt:
+  statement: balance_sheet
+  tags: [LongTermDebt, LongTermDebtAndCapitalLeaseObligations,
+         LongTermDebtCurrent, Debt]
+CashAndCashEquivalents:
+  statement: balance_sheet
+  tags: [CashAndCashEquivalentsAtCarryingValue, Cash, CashAndCashEquivalents,
+         CashAndCashEquivalentsAtCarryingValueAndTermDeposit]
+OperatingCashFlow:
+  statement: cash_flow
+  tags: [NetCashProvidedByOperatingActivities,
+         NetCashProvidedByOperatingActivitiesContinuingOperations,
+         NetCashProvidedByUsedInOperatingActivities, OperatingCashFlow]

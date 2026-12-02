@@ -1,0 +1,86 @@
+ticker,name,country,sector,currency,exchange
+AAPL,Apple Inc.,United States,Technology,USD,NASDAQ
+MSFT,Microsoft Corporation,United States,Technology,USD,NASDAQ
+NVDA,NVIDIA Corporation,United States,Technology,USD,NASDAQ
+ADBE,Adobe Inc.,United States,Technology,USD,NASDAQ
+CRM,"Salesforce, Inc.",United States,Technology,USD,NYSE
+ORCL,Oracle Corporation,United States,Technology,USD,NYSE
+IBM,International Business Machines Corp.,United States,Technology,USD,NYSE
+INTC,Intel Corporation,United States,Technology,USD,NASDAQ
+QCOM,QUALCOMM Incorporated,United States,Technology,USD,NASDAQ
+TXN,Texas Instruments Inc.,United States,Technology,USD,NASDAQ
+AMZN,"Amazon.com, Inc.",United States,Consumer Discretionary,USD,NASDAQ
+TSLA,"Tesla, Inc.",United States,Consumer Discretionary,USD,NASDAQ
+HD,"Home Depot, Inc.",United States,Consumer Discretionary,USD,NYSE
+NKE,"NIKE, Inc.",United States,Consumer Discretionary,USD,NYSE
+MCD,McDonald's Corporation,United States,Consumer Discretionary,USD,NYSE
+SBUX,Starbucks Corporation,United States,Consumer Discretionary,USD,NASDAQ
+JPM,JPMorgan Chase & Co.,United States,Financials,USD,NYSE
+BAC,Bank of America Corp.,United States,Financials,USD,NYSE
+WFC,Wells Fargo & Company,United States,Financials,USD,NYSE
+GS,"The Goldman Sachs Group, Inc.",United States,Financials,USD,NYSE
+V,Visa Inc.,United States,Financials,USD,NYSE
+MA,Mastercard Incorporated,United States,Financials,USD,NYSE
+JNJ,Johnson & Johnson,United States,Healthcare,USD,NYSE
+PFE,Pfizer Inc.,United States,Healthcare,USD,NYSE
+MRK,"Merck & Co., Inc.",United States,Healthcare,USD,NYSE
+UNH,UnitedHealth Group Inc.,United States,Healthcare,USD,NYSE
+LLY,Eli Lilly and Company,United States,Healthcare,USD,NYSE
+ABBV,AbbVie Inc.,United States,Healthcare,USD,NYSE
+XOM,Exxon Mobil Corporation,United States,Energy,USD,NYSE
+CVX,Chevron Corporation,United States,Energy,USD,NYSE
+COP,ConocoPhillips,United States,Energy,USD,NYSE
+CAT,Caterpillar Inc.,United States,Industrials,USD,NYSE
+BA,The Boeing Company,United States,Industrials,USD,NYSE
+GE,General Electric Company,United States,Industrials,USD,NYSE
+HON,Honeywell International Inc.,United States,Industrials,USD,NASDAQ
+UPS,"United Parcel Service, Inc.",United States,Industrials,USD,NYSE
+FDX,FedEx Corporation,United States,Industrials,USD,NYSE
+GOOGL,Alphabet Inc.,United States,Communication Services,USD,NASDAQ
+META,"Meta Platforms, Inc.",United States,Communication Services,USD,NASDAQ
+NFLX,"Netflix, Inc.",United States,Communication Services,USD,NASDAQ
+DIS,The Walt Disney Company,United States,Communication Services,USD,NYSE
+RELIANCE.NS,Reliance Industries Ltd.,India,Energy,INR,NSE
+TCS.NS,Tata Consultancy Services Ltd.,India,Technology,INR,NSE
+INFY.NS,Infosys Ltd.,India,Technology,INR,NSE
+HDFCBANK.NS,HDFC Bank Ltd.,India,Financials,INR,NSE
+ICICIBANK.NS,ICICI Bank Ltd.,India,Financials,INR,NSE
+HINDUNILVR.NS,Hindustan Unilever Ltd.,India,Consumer Discretionary,INR,NSE
+MARUTI.NS,Maruti Suzuki India Ltd.,India,Consumer Discretionary,INR,NSE
+TATAMOTORS.NS,Tata Motors Ltd.,India,Consumer Discretionary,INR,NSE
+SUNPHARMA.NS,Sun Pharmaceutical Industries Ltd.,India,Healthcare,INR,NSE
+LT.NS,Larsen & Toubro Ltd.,India,Industrials,INR,NSE
+ITC.NS,ITC Ltd.,India,Consumer Discretionary,INR,NSE
+WIPRO.NS,Wipro Ltd.,India,Technology,INR,NSE
+HCLTECH.NS,HCL Technologies Ltd.,India,Technology,INR,NSE
+SBIN.NS,State Bank of India,India,Financials,INR,NSE
+ONGC.NS,Oil and Natural Gas Corporation Ltd.,India,Energy,INR,NSE
+TATASTEEL.NS,Tata Steel Ltd.,India,Industrials,INR,NSE
+BAJFINANCE.NS,Bajaj Finance Ltd.,India,Financials,INR,NSE
+ASIANPAINT.NS,Asian Paints Ltd.,India,Consumer Discretionary,INR,NSE
+7203.T,Toyota Motor Corporation,Japan,Consumer Discretionary,JPY,TSE
+6758.T,Sony Group Corporation,Japan,Technology,JPY,TSE
+9984.T,SoftBank Group Corp.,Japan,Communication Services,JPY,TSE
+6861.T,Keyence Corporation,Japan,Technology,JPY,TSE
+8306.T,"Mitsubishi UFJ Financial Group, Inc.",Japan,Financials,JPY,TSE
+4502.T,Takeda Pharmaceutical Company Ltd.,Japan,Healthcare,JPY,TSE
+7267.T,"Honda Motor Co., Ltd.",Japan,Consumer Discretionary,JPY,TSE
+7751.T,Canon Inc.,Japan,Technology,JPY,TSE
+7974.T,"Nintendo Co., Ltd.",Japan,Communication Services,JPY,TSE
+9432.T,Nippon Telegraph and Telephone Corp.,Japan,Communication Services,JPY,TSE
+6501.T,"Hitachi, Ltd.",Japan,Industrials,JPY,TSE
+8058.T,Mitsubishi Corporation,Japan,Industrials,JPY,TSE
+6902.T,Denso Corporation,Japan,Consumer Discretionary,JPY,TSE
+4063.T,"Shin-Etsu Chemical Co., Ltd.",Japan,Industrials,JPY,TSE
+HSBA.L,HSBC Holdings plc,United Kingdom,Financials,GBP,LSE
+AZN.L,AstraZeneca PLC,United Kingdom,Healthcare,GBP,LSE
+SHEL.L,Shell plc,United Kingdom,Energy,GBP,LSE
+BP.L,BP p.l.c.,United Kingdom,Energy,GBP,LSE
+ULVR.L,Unilever PLC,United Kingdom,Consumer Discretionary,GBP,LSE
+RIO.L,Rio Tinto plc,United Kingdom,Industrials,GBP,LSE
+GSK.L,GSK plc,United Kingdom,Healthcare,GBP,LSE
+LLOY.L,Lloyds Banking Group plc,United Kingdom,Financials,GBP,LSE
+BATS.L,British American Tobacco p.l.c.,United Kingdom,Consumer Discretionary,GBP,LSE
+VOD.L,Vodafone Group Plc,United Kingdom,Communication Services,GBP,LSE
+NG.L,National Grid plc,United Kingdom,Industrials,GBP,LSE
+DGE.L,Diageo plc,United Kingdom,Consumer Discretionary,GBP,LSE

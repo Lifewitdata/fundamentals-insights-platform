@@ -1,0 +1,25 @@
+# Project settings — change here, not in code.
+project_name: fundamentals-insights-platform
+years: [2020, 2021, 2022, 2023, 2024]
+sample:
+  n_companies: 84
+  seed: 42
+  years: [2020, 2021, 2022, 2023, 2024]
+sec:
+  base_url: "https://www.sec.gov/files/dera/data/financial-statement-data-sets/"
+  # SEC asks for a User-Agent with a contact email. Put yours here.
+  user_agent: "Fundamentals Insights Platform research@example.com"
+  quarters: 4
+paths:
+  raw: "data/raw"
+  bronze: "data/bronze"
+  silver: "data/silver"
+  gold: "data/gold"
+  processed: "data/processed"
+  warehouse: "data/warehouse.duckdb"
+yfinance:
+  # Non-US tickers for the global add-on (plus a few US names for comparison).
+  tickers: ["RELIANCE.NS", "TCS.NS", "INFY.NS", "7203.T", "6758.T", "HSBA.L", "AZN.L", "SHEL.L", "SAP.DE", "ASML.AS"]
+world_bank:
+  countries: ["US", "IN", "JP", "GB", "DE"]
+  indicators: ["NY.GDP.MKTP.CD", "FP.CPI.TOTL.ZG"]
